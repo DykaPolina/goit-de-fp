@@ -9,7 +9,7 @@ from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 
 ROOT = os.getenv("DATA_LAKE_ROOT", ".")
-MAX_WEIGHT_KG = 250  # як у Частині 1: більші значення — склеєні діапазони, а не вага
+MAX_WEIGHT_KG = 250  # як у Частині 1: більші значення — не вага (напр. діапазон без роздільника)
 
 
 def main():
