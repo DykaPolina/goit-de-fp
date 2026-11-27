@@ -1,0 +1,11 @@
+.venv/
+.DS_Store
+__pycache__/
+.env
+part2_batch/.env
+checkpoints/
+spark-warehouse/
+part2_batch/logs/
+part2_batch/data/
+text.md
+data/

@@ -1,0 +1,4 @@
+pyspark==4.0.1
+kafka-python==2.2.15
+requests
+mysql-connector-python==9.1.0
